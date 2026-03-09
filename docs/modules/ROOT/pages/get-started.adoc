@@ -1,0 +1,47 @@
+= Get Started
+include::ROOT:partial$component-attributes.adoc[]
+
+This path is for people who are new to Pkl and want a fast first success.
+You do not need to understand the whole language before you can evaluate a module, render output, and see how reuse works.
+
+== Step 1: Install Pkl
+
+Install the CLI from xref:pkl-cli:index.adoc#installation[the installation guide].
+If you prefer to learn in an editor instead of a terminal, set up one of the xref:tools.adoc#editor-support[supported editors] as well.
+
+== Step 2: Run a Working Example
+
+Follow xref:quickstart.adoc[Quickstart] to:
+
+* create a small module
+* evaluate it with the CLI
+* render it to another format
+* amend it to create an environment-specific variant
+
+== Step 3: Choose the Next Page
+
+[cols="1,3",options="header"]
+|===
+| If your goal is to...
+| Read this next
+
+| Understand the language from the top down
+| xref:learn.adoc[Learn Pkl]
+
+| Look up exact syntax, semantics, or APIs
+| xref:reference.adoc[Reference]
+
+| See realistic sample projects
+| xref:examples.adoc[Examples]
+
+| Use Pkl from Java, Kotlin, Swift, or Go
+| xref:language-bindings.adoc[Language Bindings]
+|===
+
+== A Good Default Order
+
+. xref:pkl-cli:index.adoc#installation[Install Pkl]
+. xref:quickstart.adoc[Quickstart]
+. xref:introduction:concepts.adoc[Core Concepts]
+. xref:language-tutorial:index.adoc[Hands-on Tutorial]
+. xref:reference.adoc[Reference]

@@ -1,5 +1,11 @@
 = Language
 
-* xref:language-tutorial:index.adoc[Tutorial]
+The language documentation is split into learning material and reference material.
+
+If you are new to Pkl, start with xref:get-started.adoc[Get Started] and xref:learn.adoc[Learn Pkl].
+If you need exact semantics, APIs, or tooling details, go to xref:reference.adoc[Reference].
+
+* xref:learn.adoc[Learn Pkl]
+* xref:language-tutorial:index.adoc[Hands-on Tutorial]
 * xref:language-reference:index.adoc[Language Reference]
-* xref:standard-library.adoc[Standard Library]
+* xref:standard-library.adoc[Standard Library and Packages]

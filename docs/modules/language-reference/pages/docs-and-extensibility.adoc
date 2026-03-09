@@ -1,0 +1,50 @@
+= Docs and Extensibility
+include::ROOT:partial$component-attributes.adoc[]
+
+This page groups the parts of the language that affect runtime inputs, diagnostics, documentation, and extension hooks.
+For the exhaustive version, see xref:complete.adoc[Complete Language Reference].
+
+== Core Topics
+
+* xref:complete.adoc#resources[Resources]
+* xref:complete.adoc#errors[Errors]
+* xref:complete.adoc#debugging[Debugging]
+* xref:complete.adoc#doc-comments[Doc Comments]
+* xref:complete.adoc#member-links[Member Links]
+* xref:complete.adoc#annotations[Annotations]
+* xref:complete.adoc#external-readers[External Readers]
+
+[[resources]]
+== Resources
+
+Resources such as external properties and environment input are documented in xref:complete.adoc#resources[Resources].
+
+[[globbed-reads]]
+== Globbed Reads
+
+Globbed resource reads are documented in xref:complete.adoc#globbed-reads[Globbed Reads].
+
+[[debugging]]
+== Debugging
+
+Tracing and diagnostic helpers are documented in xref:complete.adoc#debugging[Debugging].
+
+[[doc-comments]]
+== Doc Comments
+
+Doc comment syntax is documented in xref:complete.adoc#doc-comments[Doc Comments].
+
+[[member-links]]
+== Member Links
+
+Member link syntax for generated documentation is documented in xref:complete.adoc#member-links[Member Links].
+
+[[annotations]]
+== Annotations
+
+Annotations and their effect on tools and metadata are documented in xref:complete.adoc#annotations[Annotations].
+
+[[external-readers]]
+== External Readers
+
+External module and resource readers are documented in xref:complete.adoc#external-readers[External Readers].

@@ -86,7 +86,7 @@ For users of the CLI, Pkl will by default look for proxy settings configured wit
 This can be changed by adding settings in the following locations:
 
 1. xref:pkl-cli:index.adoc#settings-file[Settings file]
-2. xref:language-reference:index.adoc#projects[PklProject file]
+2. xref:language-reference:projects-and-dependencies.adoc#projects[PklProject file]
 3. `--http-proxy` and `--http-no-proxy` CLI flags
 
 As part of this, some changes have been made to the standard library. For details, see <<standard-library-changes,Standard Library changes>>.
@@ -107,7 +107,7 @@ Improvements have been made to project dependencies (https://github.com/apple/pk
 A project dependency is a way to manage `package`-based modules.
 It provides two uses:
 
-1. A package can be imported through xref:language-reference:index.adoc#dependency-notation[dependency notation].
+1. A package can be imported through xref:language-reference:projects-and-dependencies.adoc#dependency-notation[dependency notation].
 2. Conflicting versions in the transitive dependency graph are resolved.
 
 Currently, dependencies can only be used with file-based modules.

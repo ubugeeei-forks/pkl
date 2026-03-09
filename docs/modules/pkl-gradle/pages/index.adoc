@@ -207,7 +207,7 @@ This option cannot be used together with any of the following:
 
 This option supports the same placeholders as xref:output-file[outputFile].
 
-For additional details, see xref:language-reference:index.adoc#multiple-file-output[Multiple File Output]
+For additional details, see xref:language-reference:objects-and-modules.adoc#multiple-file-output[Multiple File Output]
 in the language reference.
 ====
 

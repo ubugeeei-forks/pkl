@@ -53,7 +53,7 @@ Pkl ships with renderers for the following data formats:
 * YAML
 
 Support for other formats can be added by writing a custom renderer in Pkl or Java.
-See xref:language-reference:index.adoc#module-output[Module Output] and xref:pkl-core:index.adoc#value-visitor[Value Visitor] for more information.
+See xref:language-reference:objects-and-modules.adoc#module-output[Module Output] and xref:pkl-core:index.adoc#value-visitor[Value Visitor] for more information.
 
 [[resemblance]]
 == Resemblance
@@ -64,7 +64,7 @@ This makes the code easier to read and write.
 [[reuse]]
 == Reuse
 
-Modules can reuse other modules by xref:language-reference:index.adoc#import-module[importing] them from local or remote locations.
+Modules can reuse other modules by xref:language-reference:objects-and-modules.adoc#import-module[importing] them from local or remote locations.
 Imports can also be used to split up one large module into multiple smaller ones, increasing maintainability.
 A configurable security policy helps to keep imports under control.
 

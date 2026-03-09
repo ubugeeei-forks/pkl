@@ -1,0 +1,38 @@
+= Projects and Dependencies
+include::ROOT:partial$component-attributes.adoc[]
+
+This page groups project-level behavior: `PklProject`, package dependencies, and how dependency notation resolves.
+For the exhaustive version, see xref:complete.adoc[Complete Language Reference].
+
+== Core Topics
+
+* xref:complete.adoc#projects[Projects]
+* xref:complete.adoc#project-dependencies[Project Dependencies]
+* xref:complete.adoc#resolving-dependencies[Resolving Dependencies]
+* xref:complete.adoc#local-dependencies[Local Dependencies]
+
+[[projects]]
+== Projects
+
+Project structure and `PklProject` behavior are documented in xref:complete.adoc#projects[Projects].
+
+[[dependency-notation]]
+== Dependency Notation
+
+Dependency notation is covered by xref:complete.adoc#project-dependencies[Project Dependencies].
+Use this section when you want the URI-style syntax for importing dependencies from a project or package graph.
+
+[[project-dependencies]]
+== Project Dependencies
+
+Project and package dependency notation is documented in xref:complete.adoc#project-dependencies[Project Dependencies].
+
+[[resolving-dependencies]]
+== Resolving Dependencies
+
+Dependency resolution behavior is documented in xref:complete.adoc#resolving-dependencies[Resolving Dependencies].
+
+[[local-dependencies]]
+== Local Dependencies
+
+Local dependency behavior is documented in xref:complete.adoc#local-dependencies[Local Dependencies].

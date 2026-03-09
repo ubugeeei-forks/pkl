@@ -380,7 +380,7 @@ To make this code continue to have the same meaning, an explicit `this` referenc
 This only affects code that references these names off of implicit this.
 Code that references the name from the lexical scope will continue to work as-is.
 
-To learn more about name resolution, consult the xref:language-reference:index.adoc#name-resolution[language reference].
+To learn more about name resolution, consult xref:language-reference:expressions-and-types.adoc#name-resolution[Name Resolution].
 
 === jpkl is not published to Maven Central
 

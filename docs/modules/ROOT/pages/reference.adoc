@@ -1,0 +1,53 @@
+= Reference
+include::ROOT:partial$component-attributes.adoc[]
+
+This section is for precise answers.
+If you are still learning the mental model of Pkl, start with xref:learn.adoc[Learn Pkl] and come back here when you need exact details.
+
+[cols="1,3",options="header"]
+|===
+| Question
+| Best page
+
+| How does the language actually work?
+| xref:language-reference:index.adoc[Language Reference] and its topical subpages
+
+| Which standard library modules, methods, and classes exist?
+| xref:standard-library.adoc[Standard Library and Packages] and link:{uri-pkl-stdlib-docs-index}[Standard Library API docs]
+
+| How do I evaluate, render, document, or automate Pkl?
+| xref:tools.adoc[Tools]
+
+| How do I embed Pkl in another runtime?
+| xref:language-bindings.adoc[Language Bindings]
+|===
+
+== Language
+
+* xref:language-reference:index.adoc[Language Reference]
+* xref:language-reference:basic-values.adoc[Basic Values]
+* xref:language-reference:objects-and-modules.adoc[Objects and Modules]
+* xref:language-reference:expressions-and-types.adoc[Expressions and Types]
+* xref:language-reference:docs-and-extensibility.adoc[Docs and Extensibility]
+* xref:language-reference:projects-and-dependencies.adoc[Projects and Dependencies]
+* xref:language.adoc[Language Overview]
+
+If you want the exhaustive appendix, use xref:language-reference:complete.adoc[Complete Language Reference].
+
+== APIs and Packages
+
+* xref:standard-library.adoc[Standard Library and Packages]
+* link:{uri-pkl-stdlib-docs-index}[Standard Library API docs]
+* link:{uri-pkl-docs-base}[Package docs home]
+* xref:pkl-doc:index.adoc[Pkldoc]
+
+== Tooling
+
+* xref:pkl-cli:index.adoc[CLI]
+* xref:pkl-gradle:index.adoc[Gradle Plugin]
+* xref:tools.adoc[Tools]
+
+== Bindings
+
+* xref:language-bindings.adoc[Language Bindings]
+* xref:bindings-specification:index.adoc[Bindings Specification]

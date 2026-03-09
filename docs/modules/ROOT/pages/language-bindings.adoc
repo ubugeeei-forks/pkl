@@ -1,9 +1,22 @@
 = Language Bindings
 
-* xref:java-binding:index.adoc[Java]
-* xref:kotlin-binding:index.adoc[Kotlin]
-* xref:swift:ROOT:index.adoc[Swift]
-* xref:go:ROOT:index.adoc[Go]
-* xref:bindings-specification:index.adoc[Specification]
-** xref:bindings-specification:message-passing-api.adoc[Message Passing API]
-** xref:bindings-specification:binary-encoding.adoc[Pkl Binary Encoding]
+Pkl can be embedded in general-purpose languages and exposed as an application configuration system.
+Use these pages when you want to evaluate Pkl from another runtime, load typed configuration, or generate language bindings from schemas.
+
+== Supported Bindings
+
+* xref:java-binding:index.adoc[Java] for evaluator access, code generation, and typed configuration libraries.
+* xref:kotlin-binding:index.adoc[Kotlin] for Kotlin-first configuration and code generation workflows.
+* xref:swift:ROOT:index.adoc[Swift] for the Swift runtime bindings.
+* xref:go:ROOT:index.adoc[Go] for the Go runtime bindings.
+
+== Shared Specifications
+
+* xref:bindings-specification:index.adoc[Bindings Specification]
+* xref:bindings-specification:message-passing-api.adoc[Message Passing API]
+* xref:bindings-specification:binary-encoding.adoc[Pkl Binary Encoding]
+
+== Next Steps
+
+If you are still learning the language itself, go back to xref:learn.adoc[Learn Pkl].
+If you need exact APIs or tools, use xref:reference.adoc[Reference].

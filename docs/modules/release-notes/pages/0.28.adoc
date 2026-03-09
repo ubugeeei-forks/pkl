@@ -156,7 +156,7 @@ Thanks to https://github.com/gordonbondon[@gordonbondon] for their contribution!
 
 === Overhauled for-generator implementation
 
-The implementation of xref:language-reference:index.adoc#for-generators[for-generators] has been overhauled (https://github.com/apple/pkl/pull/844[#844]).
+The implementation of xref:language-reference:expressions-and-types.adoc#for-generators[for-generators] has been overhauled (https://github.com/apple/pkl/pull/844[#844]).
 
 This fixes some known bugs with the current for-generator implementation, and also improves code health by reducing complexity and removing workarounds and band-aids.
 
@@ -232,7 +232,7 @@ To fix, insert a semicolon between the two entries:
 
 ==== String escapes
 
-When using xref:language-reference:index.adoc#custom-string-delimiters[custom string delimiters], the escape sequence becomes backslash (`\`) plus the number of pounds used to delimit the string.
+When using xref:language-reference:basic-values.adoc#custom-string-delimiters[custom string delimiters], the escape sequence becomes backslash (`\`) plus the number of pounds used to delimit the string.
 
 Due to a parser bug, any extra pounds after this escape sequence are also permitted.
 

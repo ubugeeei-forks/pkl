@@ -1,0 +1,58 @@
+= Objects and Modules
+include::ROOT:partial$component-attributes.adoc[]
+
+This page groups the structural parts of Pkl: objects, collections, modules, imports, and output behavior.
+For the exhaustive version, see xref:complete.adoc[Complete Language Reference].
+
+== Core Topics
+
+* xref:complete.adoc#objects[Objects]
+* xref:complete.adoc#listings[Listings]
+* xref:complete.adoc#mappings[Mappings]
+* xref:complete.adoc#classes[Classes]
+* xref:complete.adoc#methods[Methods]
+* xref:complete.adoc#modules[Modules]
+
+[[late-binding]]
+== Late Binding
+
+Late binding is described in xref:complete.adoc#late-binding[Late Binding].
+Use it to understand why member lookup stays dynamic across amends, inheritance, and nested receivers.
+
+[[import-module]]
+== Importing Modules
+
+Module import syntax, semantics, and naming behavior are documented in xref:complete.adoc#import-module[Import Modules].
+
+[[globbed-imports]]
+== Globbed Imports
+
+Glob import behavior is documented in xref:complete.adoc#globbed-imports[Globbed Imports].
+Use this section when you need import patterns that match multiple modules.
+
+[[triple-dot-module-uris]]
+== Triple-Dot Module URIs
+
+Ancestor-relative imports are documented in xref:complete.adoc#triple-dot-module-uris[Triple-Dot Module URIs].
+
+[[module-amend]]
+== Module Amend
+
+Module amendment is documented in xref:complete.adoc#module-amend[Module Amend].
+Use it when you want one module to start from another module and override only the differences.
+
+[[module-output]]
+== Module Output
+
+Output configuration from inside a module is documented in xref:complete.adoc#module-output[Module Output].
+
+[[in-language]]
+== In-Language Output
+
+In-language output configuration is documented in xref:complete.adoc#in-language[In-Language].
+Use it when you want output behavior to live in the module rather than only in CLI flags.
+
+[[multiple-file-output]]
+== Multiple File Output
+
+Multi-file rendering is documented in xref:complete.adoc#multiple-file-output[Multiple File Output].

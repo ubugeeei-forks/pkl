@@ -102,7 +102,7 @@ To learn more about this feature, consult https://github.com/apple/pkl-evolution
 Pkl 0.31 introduces a new framework for implementing CLI tools in Pkl (pr:https://github.com/apple/pkl/pull/1367[], pr:https://github.com/apple/pkl/pull/1431[], pr:https://github.com/apple/pkl/pull/1432[], pr:https://github.com/apple/pkl/pull/1436[], pr:https://github.com/apple/pkl/pull/1440[], pr:https://github.com/apple/pkl/pull/1444[]).
 
 The framework provides a way to build command line tools with user experience idioms that will be immediately familiar to users.
-CLI tools implemented in Pkl have largely the same capabilities as normal Pkl evaluation (i.e. writing to standard output and files), but this may be extended using xref:language-reference:index.adoc#external-readers[external readers].
+CLI tools implemented in Pkl have largely the same capabilities as normal Pkl evaluation (i.e. writing to standard output and files), but this may be extended using xref:language-reference:docs-and-extensibility.adoc#external-readers[external readers].
 
 Commands are defined by extending the pkldoc:#[pkl:Command] module:
 
@@ -196,7 +196,7 @@ image::syntax-highlight-error.png[syntax highlighted output]
 [[cli-dependency-notation]]
 === CLI Support for Dependency Notation
 
-The Pkl CLI now supports specifying modules using xref:language-reference:index.adoc#project-dependencies[dependency notation] (pr:https://github.com/apple/pkl/pull/1434[], pr:https://github.com/apple/pkl/pull/1439[]).
+The Pkl CLI now supports specifying modules using xref:language-reference:projects-and-dependencies.adoc#project-dependencies[dependency notation] (pr:https://github.com/apple/pkl/pull/1434[], pr:https://github.com/apple/pkl/pull/1439[]).
 This is especially helpful for <<cli-framework,CLI commands>> defined in Packages:
 
 [source,bash]
@@ -208,7 +208,7 @@ This enhancement applies to the `pkl eval`, `pkl run`, `pkl test`, and `pkl anal
 It also applies to the `pkldoc`, `pkl-codegen-java`, and `pkl-codegen-kotlin` tools.
 
 [NOTE]
-Dependency notation only works for remote package dependencies. xref:language-reference:index.adoc#local-dependencies[Local dependencies] are not supported.
+Dependency notation only works for remote package dependencies. xref:language-reference:projects-and-dependencies.adoc#local-dependencies[Local dependencies] are not supported.
 
 === Property Converter Annotations
 

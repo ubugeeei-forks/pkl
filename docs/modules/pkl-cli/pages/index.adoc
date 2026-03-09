@@ -407,7 +407,7 @@ pkl eval -m . myFiles.pkl
 pkl eval -m "%{moduleName}" foo.pkl bar.pkl
 ----
 
-For additional details, see xref:language-reference:index.adoc#multiple-file-output[Multiple File Output]
+For additional details, see xref:language-reference:objects-and-modules.adoc#multiple-file-output[Multiple File Output]
 in the language reference.
 ====
 
@@ -677,7 +677,7 @@ This command also takes <<common-options,common options>>.
 This command takes the dependencies of a project, and writes the resolved versions a file at path `PklProject.deps.json`.
 
 It builds a dependency list, taking the latest minor version in case of version conflicts.
-For more details, see the xref:language-reference:index.adoc#resolving-dependencies[resolving dependencies] section of the language reference.
+For more details, see the xref:language-reference:projects-and-dependencies.adoc#resolving-dependencies[resolving dependencies] section of the language reference.
 
 Examples:
 [source,shell]
@@ -721,7 +721,7 @@ This command produces an object with two properties, `imports` and `resolvedImpo
 The `imports` property is a mapping of a module's absolute URI, to the set of imports declared within that module.
 
 The `resolvedImports` property is a mapping of a module's absolute URI (as stated in `imports`), to the resolved absolute URI that might be useful for fetching the module's contents.
-For example, a xref:language-reference:index.adoc#local-dependencies[local dependency] import will have an in-language URI with scheme `projectpackage:`, and may have resolved URI with scheme `file:` (assuming that the project is file-based).
+For example, a xref:language-reference:projects-and-dependencies.adoc#local-dependencies[local dependency] import will have an in-language URI with scheme `projectpackage:`, and may have resolved URI with scheme `file:` (assuming that the project is file-based).
 
 Examples:
 
@@ -880,7 +880,7 @@ parrot {
 To render output as JSON, YAML, XML property list, or Java properties,
 use `--format json`, `--format yaml`, `--format plist`, or `--format properties`, respectively.
 
-To control the output format from within Pkl code, see xref:language-reference:index.adoc#module-output[Module Output].
+To control the output format from within Pkl code, see xref:language-reference:objects-and-modules.adoc#module-output[Module Output].
 
 To read a source module from standard input rather than a file, use `-` as a module name:
 
@@ -926,7 +926,7 @@ The separator can be customized using the `--module-output-separator` option.
 CLI tools can be implemented in Pkl by modules extending the `pkl:Command` module.
 With `pkl:Command`, you can define a script in Pkl that is executed by your shell, providing a better CLI experience.
 
-Regular evaluation requires use of xref:language-reference:index.adoc#resources[resources] like properties and evironment variables to provide parameters:
+Regular evaluation requires use of xref:language-reference:docs-and-extensibility.adoc#resources[resources] like properties and evironment variables to provide parameters:
 [source,bash]
 ----
 $ pkl eval script.pkl -p username=me -p password=password
@@ -941,7 +941,7 @@ $ ./script.pkl --username=admin --password=hunter2
 
 Pkl commands have a few properties that distinguish them from standard module evaluation:
 
-* Users provide input to commands using familiar command line idioms, providing a better experience than deriving inputs from xref:language-reference:index.adoc#resources[resources] like external properties or environment variables.
+* Users provide input to commands using familiar command line idioms, providing a better experience than deriving inputs from xref:language-reference:docs-and-extensibility.adoc#resources[resources] like external properties or environment variables.
 * Commands can dynamically import modules when they are specified as command line options.
 * Commands may write to standard output (via `output.text` or `output.bytes`) and the filesystem (via `output.files`) in the same evaluation.
 * Command file output may write to any absolute path (not only relative to the `--multiple-file-output-path` option).
@@ -980,7 +980,7 @@ Commands can return a failure using `throw` (exit code 1), but otherwise may not
 
 Other than the differences listed above, commands behave like any other Pkl module.
 For example, there is no way to execute other programs or make arbitrary HTTP requests.
-If additional functionality is desired, xref:language-reference:index.adoc#external-readers[external readers] may be used to extends Pkl's capabilities.
+If additional functionality is desired, xref:language-reference:docs-and-extensibility.adoc#external-readers[external readers] may be used to extends Pkl's capabilities.
 
 === Command Options
 
@@ -988,9 +988,9 @@ Each property of a command's options class becomes a command line option.
 Properties with the `local`, `hidden`, `fixed`, and/or `const` modifiers are not parsed as options
 A property's doc comment, if present, becomes the corresponding option's CLI help description.
 Doc comments are interpreted as Markdown text and formatted nicely when displayed to users.
-Properties must have xref:language-reference:index.adoc#type-annotations[type annotations] to determine how they are parsed.
+Properties must have xref:language-reference:expressions-and-types.adoc#type-annotations[type annotations] to determine how they are parsed.
 
-Properties may be xref:language-reference:index.adoc#annotations[annotated] to influence how they behave:
+Properties may be xref:language-reference:docs-and-extensibility.adoc#annotations[annotated] to influence how they behave:
 
 * Properties annotated with link:{uri-stdlib-Command-Flag}[`@Flag`] become CLI flags named `--<property name>` that accept a value.
 * `Boolean` properties annotated with link:{uri-stdlib-Command-BooleanFlag}[`@BooleanFlag`] become CLI flags named `--<property name>` and `--no-<property name>` that result in `true` and `false` values, respectively.
@@ -1038,7 +1038,7 @@ False values: `false`, `f`, `0`, `no`, `n`, `off`
 |`Int8`, `Int16`, `Int32`, `UInt`, `UInt8`, `UInt16`, `UInt32`
 |Value is parsed as a `Int` and must be within the type's range.
 
-|xref:language-reference:index.adoc#union-types[Union] of xref:language-reference:index.adoc#string-literal-types[string literals]
+|xref:language-reference:expressions-and-types.adoc#union-types[Union] of xref:language-reference:expressions-and-types.adoc#string-literal-types[string literals]
 |Value is used verbatim but must match a member of the union.
 
 |`List<Element>`, `Listing<Element>`, `Set<Element>`
@@ -1060,14 +1060,14 @@ If a flag that accepts only a single value is provided multiple times, the last 
 
 Only a single positional argument accepting multiple values is permitted per command.
 
-A property with a xref:language-reference:index.adoc#nullable-types[nullable type] is optional and, if not specified on the command line, will have value `null`.
+A property with a xref:language-reference:expressions-and-types.adoc#nullable-types[nullable type] is optional and, if not specified on the command line, will have value `null`.
 Properties with default values are also optional.
 Type constraints are evaluated when the command is executed, so additional restrictions on option values are enforced at runtime.
 
 ==== Custom Option Conversion and Aggregation
 
 A property may be annotated with any type if its `@Flag` or `@Argument` annotation sets the `convert` or `transformAll` properties.
-The `convert` property is a xref:language-reference:index.adoc#anonymous-functions[function] that overrides how _each_ raw option value is interpreted.
+The `convert` property is a xref:language-reference:expressions-and-types.adoc#anonymous-functions[function] that overrides how _each_ raw option value is interpreted.
 The `transformAll` property is a function that overrides how _all_ parsed option values become the final property value.
 
 The `convert` and `transformAll` functions may return an pkldoc:Import[pkl:Command] value that is replaced during option parsing with the actual value of the module specified by its `uri` property.
@@ -1360,7 +1360,7 @@ it works as follows:
 
 * The REPL environment is represented as a synthetic Pkl module.
 * When a new member is defined, it is added to the current REPL module.
-* When an existing member is redefined, it is added to a new REPL module that xref:language-reference:index.adoc#module-amend[amends] the previous REPL module.
+* When an existing member is redefined, it is added to a new REPL module that xref:language-reference:objects-and-modules.adoc#module-amend[amends] the previous REPL module.
 
 [[settings-file]]
 == Settings File
@@ -1413,7 +1413,7 @@ When determining proxy settings, Pkl will look at the following locations, in or
 
 1. OS settings (on macOS, Windows, and GNOME environments)
 2. <<settings-file,Settings file>>
-3. xref:language-reference:index.adoc#projects[PklProject file]
+3. xref:language-reference:projects-and-dependencies.adoc#projects[PklProject file]
 4. `--http-proxy` and `--http-no-proxy` CLI flags
 
 [NOTE]

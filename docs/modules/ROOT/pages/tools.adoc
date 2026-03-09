@@ -1,10 +1,29 @@
 = Tools
 include::ROOT:partial$component-attributes.adoc[]
 
-* xref:pkl-cli:index.adoc[CLI]
-* xref:pkl-doc:index.adoc[Pkldoc]
-* xref:pkl-gradle:index.adoc[Gradle Plugin]
-* Editor support
-** xref:intellij:ROOT:index.adoc[IntelliJ]
-** xref:vscode:ROOT:index.adoc[VSCode]
-** xref:neovim:ROOT:index.adoc[Neovim]
+Use these pages when you already know which task you need to accomplish: evaluating modules, generating docs, automating builds, or editing Pkl comfortably.
+
+[[authoring-and-evaluation]]
+== Authoring and Evaluation
+
+* xref:pkl-cli:index.adoc[CLI] for installation, evaluation, rendering, the REPL, and project workflows.
+* xref:quickstart.adoc[Quickstart] if you want a minimal end-to-end example first.
+
+[[automation-and-builds]]
+== Automation and Builds
+
+* xref:pkl-gradle:index.adoc[Gradle Plugin] for build integration, generation, and automation.
+* xref:integrations.adoc[Framework Integrations] for ecosystem-specific integrations such as Spring Boot.
+
+[[documentation-and-api-surfaces]]
+== Documentation and API Surfaces
+
+* xref:pkl-doc:index.adoc[Pkldoc] to generate browsable documentation for your own packages.
+* xref:standard-library.adoc[Standard Library and Packages] to browse published APIs.
+
+[[editor-support]]
+== Editor Support
+
+* xref:intellij:ROOT:index.adoc[IntelliJ]
+* xref:vscode:ROOT:index.adoc[VSCode]
+* xref:neovim:ROOT:index.adoc[Neovim]

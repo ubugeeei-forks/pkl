@@ -1,16 +1,17 @@
-= Tutorial
+= Hands-on Tutorial
 include::ROOT:partial$component-attributes.adoc[]
 
-Welcome to the Pkl tutorial. We will get you up and running quickly!
-If you are new to Pkl, we recommend that you follow along with the code examples.
+Welcome to the Pkl tutorial.
+If you are new to Pkl, start with xref:ROOT:quickstart.adoc[Quickstart] and then follow along with these examples.
 This tutorial describes interactions with the xref:pkl-cli:index.adoc#repl[REPL].
 For an even more interactive experience, follow along using a xref:main:ROOT:tools.adoc[supported editor].
 
-For more comprehensive documentation, see xref:language-reference:index.adoc[Language Reference].
+For the recommended reading order, see xref:ROOT:learn.adoc[Learn Pkl].
+For more comprehensive documentation, see xref:ROOT:reference.adoc[Reference].
 For ready-to-go examples with full source code, see xref:ROOT:examples.adoc[].
-For API documentation, see xref:ROOT:standard-library.adoc[Standard Library].
+For API documentation, see xref:ROOT:standard-library.adoc[Standard Library and Packages].
 
-Pick a tutorial by topic:
+Work through the tutorial in order:
 
 1. xref:01_basic_config.adoc[Basic Configuration]
 2. xref:02_filling_out_a_template.adoc[Filling out a Template]

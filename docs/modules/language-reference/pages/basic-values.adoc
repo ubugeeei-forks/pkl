@@ -1,0 +1,26 @@
+= Basic Values
+include::ROOT:partial$component-attributes.adoc[]
+
+This page groups the small, frequently looked-up parts of the language: literals, scalar values, and string syntax.
+For the exhaustive version, see xref:complete.adoc[Complete Language Reference].
+
+== Core Topics
+
+* xref:complete.adoc#comments[Comments]
+* xref:complete.adoc#numbers[Numbers]
+* xref:complete.adoc#booleans[Booleans]
+* xref:complete.adoc#strings[Strings]
+* xref:complete.adoc#durations[Durations]
+* xref:complete.adoc#data-sizes[Data Sizes]
+
+[[integers]]
+== Integers
+
+Integer literals, arithmetic rules, and numeric constraints are documented in xref:complete.adoc#numbers[Numbers].
+Use this section when you need literal syntax, overflow behavior, or numeric type details.
+
+[[custom-string-delimiters]]
+== Custom String Delimiters
+
+Custom string delimiters are documented in xref:complete.adoc#custom-string-delimiters[Custom String Delimiters].
+Use them when ordinary quoted strings would require too much escaping.

@@ -10,7 +10,7 @@ The second element of the array is the message body, encoded as a map.
 
 Messages are passed between the _client_ and the _server_.
 When hosting Pkl (for example, the Swift application when using pkl-swift), the _client_ is the host program and the _server_ is the entity that provides controls for interacting with Pkl.
-When implementing an xref:language-reference:index.adoc#external-readers[external reader], the _client_ is the external reader process and the _server_ is the Pkl evaluator.
+When implementing an xref:language-reference:docs-and-extensibility.adoc#external-readers[external reader], the _client_ is the external reader process and the _server_ is the Pkl evaluator.
 
 For example, in JSON representation:
 
@@ -364,7 +364,7 @@ Code: `0x25` +
 Type: <<server-message,Server>> <<one-way-message,One Way>>
 
 Tells the client to emit a log message, during the execution of a Pkl program.
-A log can occur through a xref:language-reference:index.adoc#debugging[trace()] expression, or through a warning (for example, when encountering a link:{uri-stdlib-Deprecated}[Deprecated] value.)
+A log can occur through a xref:language-reference:docs-and-extensibility.adoc#debugging[trace()] expression, or through a warning (for example, when encountering a link:{uri-stdlib-Deprecated}[Deprecated] value.)
 
 [source,pkl]
 ----
@@ -488,7 +488,7 @@ Code: `0x2a` +
 Type: <<server-message,Server>> <<request-message,Request>>
 
 List resources at the specified base path.
-This message occurs during the evaluation of a xref:language-reference:index.adoc#globbed-reads[globbed read], when a scheme matches a client resource reader's scheme.
+This message occurs during the evaluation of a xref:language-reference:docs-and-extensibility.adoc#globbed-reads[globbed read], when a scheme matches a client resource reader's scheme.
 
 If the resource reader does not have hierarchical URIs, `dummy` is used as the path, and the response is expected to contain all resource elements for that scheme.
 
@@ -546,7 +546,7 @@ Code: `0x2c` +
 Type: <<server-message,Server>> <<request-message,Request>>
 
 List modules at the specified base path.
-This message occurs during the evaluation of a xref:language-reference:index.adoc#globbed-imports[globbed import], when a scheme matches a client resource reader's scheme.
+This message occurs during the evaluation of a xref:language-reference:objects-and-modules.adoc#globbed-imports[globbed import], when a scheme matches a client resource reader's scheme.
 
 If the module reader does not have hierarchical URIs, `dummy` is used as the path, and the response is expected to contain all module elements for that scheme.
 
@@ -603,7 +603,7 @@ class PathElement {
 Code: `0x2e` +
 Type: <<server-message,Server>> <<request-message,Request>>
 
-Initialize an xref:language-reference:index.adoc#external-readers[External Module Reader].
+Initialize an xref:language-reference:docs-and-extensibility.adoc#external-readers[External Module Reader].
 This message is sent to external reader processes the first time a module scheme it is registered for is read.
 
 [source,pkl]
@@ -643,7 +643,7 @@ spec: ClientModuleReader?
 Code: `0x30` +
 Type: <<server-message,Server>> <<request-message,Request>>
 
-Initialize an xref:language-reference:index.adoc#external-readers[External Resource Reader].
+Initialize an xref:language-reference:docs-and-extensibility.adoc#external-readers[External Resource Reader].
 This message is sent to external reader processes the first time a resource scheme it is registered for is read.
 
 [source,pkl]

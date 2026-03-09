@@ -1,0 +1,51 @@
+= Expressions and Types
+include::ROOT:partial$component-attributes.adoc[]
+
+This page groups the parts of the language that are usually consulted while writing logic: type syntax, functions, generators, and lookup rules.
+For the exhaustive version, see xref:complete.adoc[Complete Language Reference].
+
+== Core Topics
+
+* xref:complete.adoc#advanced-topics[Advanced Topics]
+* xref:complete.adoc#type-aliases[Type Aliases]
+* xref:complete.adoc#type-annotations[Type Annotations]
+* xref:complete.adoc#anonymous-functions[Anonymous Functions]
+* xref:complete.adoc#for-generators[For Generators]
+* xref:complete.adoc#name-resolution[Name Resolution]
+
+[[type-annotations]]
+== Type Annotations
+
+Type annotations are documented in xref:complete.adoc#type-annotations[Type Annotations].
+Use this when you need the exact rules for inference, defaults, and required properties.
+
+[[union-types]]
+== Union Types
+
+Union type syntax and semantics are documented in xref:complete.adoc#union-types[Union Types].
+
+[[string-literal-types]]
+== String Literal Types
+
+String literal types are documented in xref:complete.adoc#string-literal-types[String Literal Types].
+
+[[nullable-types]]
+== Nullable Types
+
+Nullable type behavior is documented in xref:complete.adoc#nullable-types[Nullable Types].
+
+[[anonymous-functions]]
+== Anonymous Functions
+
+Anonymous functions are documented in xref:complete.adoc#anonymous-functions[Anonymous Functions].
+
+[[for-generators]]
+== For Generators
+
+For-generator syntax and semantics are documented in xref:complete.adoc#for-generators[For Generators].
+Use this section when you are generating members or collection elements declaratively.
+
+[[name-resolution]]
+== Name Resolution
+
+Name lookup order and resolution rules are documented in xref:complete.adoc#name-resolution[Name Resolution].

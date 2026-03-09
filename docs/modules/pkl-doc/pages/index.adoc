@@ -41,10 +41,10 @@ Comment folding::
 Expand and collapse multi-paragraph doc comments.
 Markdown support::
 Write doc comments in Markdown.
-See xref:language-reference:index.adoc#doc-comments[Doc Comments] for details.
+See xref:language-reference:docs-and-extensibility.adoc#doc-comments[Doc Comments] for details.
 Member links::
 Link to other members from your doc comments.
-See xref:language-reference:index.adoc#member-links[Member Links] for details.
+See xref:language-reference:docs-and-extensibility.adoc#member-links[Member Links] for details.
 Member anchors::
 Get a member's deep link by clicking its anchor symbol and copying the URL in the address bar.
 Cross-site links::

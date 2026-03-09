@@ -1,0 +1,71 @@
+= Quickstart
+include::ROOT:partial$component-attributes.adoc[]
+
+This quickstart shows the shortest useful Pkl workflow:
+write a module, evaluate it, render it, and reuse it by amending another module.
+
+== 1. Create a Module
+
+Create a file called `base.pkl`:
+
+[source,{pkl}]
+----
+app {
+  name = "catalog-service"
+  host = "127.0.0.1"
+  port = 8080
+  logLevel = "info"
+}
+----
+
+Evaluate it:
+
+[source,shell]
+----
+pkl eval base.pkl
+----
+
+Pkl validates the module and prints its evaluated result.
+Even when the default output looks similar to the input, evaluation is still doing useful work: syntax checking, validation, and computed output.
+
+== 2. Render the Same Data in Another Format
+
+Render the module as JSON:
+
+[source,shell]
+----
+pkl eval -f json base.pkl
+----
+
+This is the core Pkl loop: write configuration as code, then render it into the data format your tool or application expects.
+
+== 3. Reuse a Module Instead of Copying It
+
+Create `prod.pkl`:
+
+[source,{pkl}]
+----
+amends "base.pkl"
+
+app {
+  host = "0.0.0.0"
+  port = 80
+  logLevel = "warn"
+}
+----
+
+Evaluate the production variant:
+
+[source,shell]
+----
+pkl eval -f json prod.pkl
+----
+
+`prod.pkl` starts from `base.pkl` and overrides only the values that changed.
+That reuse model is one of the main reasons Pkl scales better than copying raw JSON or YAML files.
+
+== Where to Go Next
+
+* xref:introduction:concepts.adoc[Core Concepts] to understand modules, rendering, schemas, and reuse.
+* xref:language-tutorial:index.adoc[Hands-on Tutorial] for a deeper guided tour.
+* xref:reference.adoc[Reference] when you need exact syntax, APIs, or tooling details.

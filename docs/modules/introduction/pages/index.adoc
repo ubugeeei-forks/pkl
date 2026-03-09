@@ -5,6 +5,10 @@ Pkl -- pronounced _Pickle_ -- is a configuration-as-code language with rich vali
 It can be used as a command line tool, software library, or build plugin.
 Pkl scales from small to large, simple to complex, ad-hoc to recurring configuration tasks.
 
+This section explains why Pkl exists and what mental model to carry into the rest of the docs.
+If you want to write code immediately, start with xref:ROOT:quickstart.adoc[Quickstart].
+If you want the curated learning order, follow xref:ROOT:learn.adoc[Learn Pkl].
+
 We created Pkl because we believe that configuration is best expressed in a special-purpose configuration language;
 a blend between a static configuration format, and a general-purpose programming language.
 

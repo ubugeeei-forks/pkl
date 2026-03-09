@@ -2,7 +2,7 @@
 include::../partials/component-attributes.adoc[]
 
 The standard library is a set of Pkl modules, versioned and distributed together with the language.
-It is documented in the link:{uri-pkl-stdlib-docs-index}[API Docs].
+Its API surface lives in the link:{uri-pkl-stdlib-docs-index}[Standard Library API docs].
 
 To import a standard library module, use `import "pkl:<identifier>"`.
 For example, `import "pkl:json"` imports the `pkl.json` module.
@@ -11,3 +11,39 @@ The `pkl.base` module defines the most fundamental properties, methods, and clas
 Its members are automatically available in every module and hence, it does not need to be imported.
 
 The default module allowlist (`--allowed-modules`) grants access to all standard library modules.
+
+Use this page as the map for API docs:
+
+[cols="1,3",options="header"]
+|===
+| Area
+| Start here
+
+| Core types, collections, functions, annotations, and renderers
+| link:{uri-stdlib-baseModule}[pkl.base]
+
+| Evaluator settings and runtime configuration
+| link:{uri-stdlib-evaluatorSettingsModule}[pkl.EvaluatorSettings]
+
+| Introspection and analysis
+| link:{uri-stdlib-reflectModule}[pkl.reflect] and link:{uri-stdlib-analyzeModule}[pkl.analyze]
+
+| Data formats and serialization helpers
+| link:{uri-stdlib-yamlModule}[pkl.yaml], link:{uri-stdlib-xmlModule}[pkl.xml], link:{uri-stdlib-protobufModule}[pkl.protobuf], and link:{uri-stdlib-pklbinaryModule}[pkl.pklbinary]
+
+| Utility modules
+| link:{uri-stdlib-mathModule}[pkl.math] and link:{uri-stdlib-CommandModule}[pkl.Command]
+|===
+
+== Package Docs
+
+Pkl package documentation is hosted separately from the user manual.
+Use link:{uri-pkl-docs-base}[the package docs home] to browse published package APIs, including the standard library.
+
+If you maintain your own packages, generate API-style documentation with xref:pkl-doc:index.adoc[Pkldoc].
+
+== Related Pages
+
+* xref:reference.adoc[Reference]
+* xref:language-reference:index.adoc[Language Reference]
+* xref:pkl-doc:index.adoc[Pkldoc]
